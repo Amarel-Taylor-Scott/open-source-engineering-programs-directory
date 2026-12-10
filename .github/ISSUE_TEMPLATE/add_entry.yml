@@ -1,0 +1,22 @@
+name: Add or update an entry
+description: Suggest an open-source data, scientific, publishing, GIS, container, or dev program or correction
+labels: ["entry"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Program name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical HTTPS homepage or repository URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Maintainer, category, SPDX license, and concise factual summary
+    validations:
+      required: true

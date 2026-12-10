@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-source-engineering-programs-directory"
+version = "0.1.0"
+description = "Curated directory of open-source scientific, data, publishing, GIS, container & dev programs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = [
+    "open-source",
+    "developer-tools",
+    "scientific-computing",
+    "data-engineering",
+    "self-hosted",
+    "directory",
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/open-source-engineering-programs-directory"
+
+[project.scripts]
+oss-eng-dir = "main:main"
+
+[tool.setuptools]
+py-modules = ["__version__", "data", "report", "main"]
