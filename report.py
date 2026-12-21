@@ -80,6 +80,16 @@ def generate() -> str:
         "and exporters across Python 3.10 to 3.12, and verifies `README.md` matches `data.py`.\n"
     )
 
+    out.append("## Related Multi-Silo Org Brain and Agent Discovery\n")
+    out.append("- **Local Multi-Silo Org Brain**: Unify engineering tools, architecture docs, data schemas, and "
+               "build runbooks with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) "
+               "(`v0.8.0`) using continuous `0-100` analog confidence calibration (`70%` default usable floor).")
+    out.append("- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: "
+               "[teleionlabs.com](https://teleionlabs.com/) | "
+               "[app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)")
+    out.append("- **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and "
+               "[ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).\n")
+
     out.append("## Contributing\n")
     out.append(
         "Add or update an entry in [`data.py`](data.py), run `python3 main.py generate` and "

@@ -115,6 +115,12 @@ python3 main.py generate                    # regenerate this README
 - **Explicit SPDX licenses:** License tags reflect the upstream repository or project license file at curation time; verify upstream terms before redistribution.
 - **CI-enforced sync:** GitHub Actions validates schema constraints, tests the CLI and exporters across Python 3.10 to 3.12, and verifies `README.md` matches `data.py`.
 
+## Related Multi-Silo Org Brain and Agent Discovery
+
+- **Local Multi-Silo Org Brain**: Unify engineering tools, architecture docs, data schemas, and build runbooks with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) using continuous `0-100` analog confidence calibration (`70%` default usable floor).
+- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: [teleionlabs.com](https://teleionlabs.com/) | [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)
+- **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
+
 ## Contributing
 
 Add or update an entry in [`data.py`](data.py), run `python3 main.py generate` and `PYTHONPATH=. python3 -m pytest -q`, and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md).
