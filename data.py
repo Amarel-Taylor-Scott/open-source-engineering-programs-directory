@@ -20,6 +20,7 @@ class Category(Enum):
     scientific_viz = "scientific_viz"
     docs_publishing_media = "docs_publishing_media"
     containers_build_dev = "containers_build_dev"
+    materials_supply_chain = "materials_supply_chain"
 
     @property
     def label(self) -> str:
@@ -28,6 +29,7 @@ class Category(Enum):
             "scientific_viz": "Scientific Computing & Visualization",
             "docs_publishing_media": "Document Authoring, PDF & Publishing",
             "containers_build_dev": "Containers, Sandboxing & Build Systems",
+            "materials_supply_chain": "Materials Science, Atomistic Simulation & Physical Supply Chains",
         }[self.value]
 
 
@@ -624,5 +626,107 @@ TOOLS: list[Tool] = [
         "CC0-1.0",
         note="Lightweight project-specific command runner written in Rust offering clean recipe syntax, dotenv loading, and shell recipes.",
         tags=("task-runner", "cli", "rust", "developer-tools"),
+    ),
+
+    # --- Materials Science, Atomistic Simulation & Physical Supply Chains ---
+    Tool(
+        "pymatgen",
+        "Materials Project",
+        Category.materials_supply_chain,
+        "https://pymatgen.org",
+        True,
+        "MIT",
+        note="Python Materials Genomics library for crystal structure analysis, phase diagrams, electronic structure, and diffraction workflows.",
+        tags=("materials-science", "crystallography", "phase-diagrams", "python"),
+    ),
+    Tool(
+        "Atomic Simulation Environment (ASE)",
+        "ASE Developers",
+        Category.materials_supply_chain,
+        "https://wiki.fysik.dtu.dk/ase",
+        True,
+        "LGPL-2.1-or-later",
+        note="Python toolkit for setting up, steering, and analyzing atomistic simulations across DFT, molecular dynamics, and machine-learned potentials.",
+        tags=("atomistic", "materials-science", "molecular-dynamics", "dft"),
+    ),
+    Tool(
+        "LAMMPS",
+        "Sandia National Laboratories",
+        Category.materials_supply_chain,
+        "https://www.lammps.org",
+        True,
+        "GPL-2.0-only",
+        note="Classical molecular dynamics simulator for metals, semiconductors, polymers, and solid-state materials with MPI/GPU acceleration.",
+        tags=("molecular-dynamics", "materials-science", "semiconductors", "hpc"),
+    ),
+    Tool(
+        "Quantum ESPRESSO",
+        "Quantum ESPRESSO Foundation",
+        Category.materials_supply_chain,
+        "https://www.quantum-espresso.org",
+        True,
+        "GPL-2.0-or-later",
+        note="Integrated suite for electronic-structure calculations and nanoscale materials modeling based on plane waves and pseudopotentials.",
+        tags=("dft", "quantum-chemistry", "materials-science", "crystals"),
+    ),
+    Tool(
+        "Cantera",
+        "Cantera Developers",
+        Category.materials_supply_chain,
+        "https://cantera.org",
+        True,
+        "BSD-3-Clause",
+        note="Object-oriented chemical kinetics, thermodynamics, and transport-process solver across C++, Python, and MATLAB.",
+        tags=("thermodynamics", "chemical-kinetics", "transport", "engineering"),
+    ),
+    Tool(
+        "CoolProp",
+        "CoolProp Contributors",
+        Category.materials_supply_chain,
+        "https://coolprop.org",
+        True,
+        "MIT",
+        note="Thermophysical property database and equations-of-state library for pure fluids, refrigerants, and datacenter liquid-cooling loops.",
+        tags=("thermophysical", "thermal-cooling", "fluids", "engineering"),
+    ),
+    Tool(
+        "RDKit",
+        "RDKit Community",
+        Category.materials_supply_chain,
+        "https://www.rdkit.org",
+        True,
+        "BSD-3-Clause",
+        note="Cheminformatics and molecular modeling toolkit written in C++ and Python for 2D/3D descriptors, SMILES, and reaction graphs.",
+        tags=("cheminformatics", "molecules", "chemistry", "c++", "python"),
+    ),
+    Tool(
+        "DeepChem",
+        "DeepChem Contributors",
+        Category.materials_supply_chain,
+        "https://deepchem.io",
+        True,
+        "MIT",
+        note="Open scientific machine-learning library hosting MoleculeNet benchmarks, crystal graph networks, and molecular property predictors.",
+        tags=("molecules", "materials-ml", "moleculenet", "python"),
+    ),
+    Tool(
+        "equity-research-signal-kit",
+        "Teleion Labs",
+        Category.materials_supply_chain,
+        "https://github.com/Amarel-Taylor-Scott/equity-research-signal-kit",
+        True,
+        "MIT",
+        note="Pure-stdlib 10-tier Physical-AI manufacturing supply-chain rebound engine, SiC/AlSiC thermal substrate FOM scorer, and walk-forward ranker.",
+        tags=("supply-chain", "semiconductors", "materials-science", "quant"),
+    ),
+    Tool(
+        "teleion-open-engineering-and-safety-datasets",
+        "Teleion Labs",
+        Category.materials_supply_chain,
+        "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets",
+        True,
+        "MIT",
+        note="Columnar Parquet corpus of 202,658 verified rows covering elements, crystals, JANAF species, molecules, substrates, and engineering tests.",
+        tags=("parquet", "datasets", "materials-science", "engineering"),
     ),
 ]

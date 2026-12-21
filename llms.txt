@@ -1,16 +1,10 @@
-# Open-Source Engineering & Developer Programs Directory
+# open-source-engineering-programs-directory
 
-> Pure-stdlib curated, machine-readable directory and CLI (`oss-eng-dir`) cataloging open-source data engines, columnar analytics, scientific computing, GIS, publishing, media, sandboxing, and build systems.
+> Curated, machine-readable registry (`67` entries across 5 categories) of open-source data engines, scientific computing, materials science & atomistic simulation, Physical-AI manufacturing supply-chain engines, document publishing, and sandboxing tools.
 
-## Primary Files
-
-- README (generated): https://github.com/Amarel-Taylor-Scott/open-source-engineering-programs-directory/blob/main/README.md
-- Registry Data: https://github.com/Amarel-Taylor-Scott/open-source-engineering-programs-directory/blob/main/data.py
-- CLI Entry Point: https://github.com/Amarel-Taylor-Scott/open-source-engineering-programs-directory/blob/main/main.py
-- Agent Skill: https://github.com/Amarel-Taylor-Scott/open-source-engineering-programs-directory/blob/main/SKILL.md
-- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/open-source-engineering-programs-directory/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
-
-## Ecosystem Links
-
-- Local Multi-Silo Org Brain (`v0.8.0`, 0-100 analog confidence calibration with 70% default usable floor): https://github.com/Amarel-Taylor-Scott/org-brain-generator
-- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
+- Registry Source: `data.py`
+- CLI & Exporter (`json` / `csv` / `generate`): `main.py`
+- Markdown Report Generator: `report.py`
+- Agent Skill Specification: `SKILL.md`
+- Attribution & Provenance: `ATTRIBUTION_AND_PRIOR_ART.md`
+- Live Multi-Silo Analog 0-100 Org Brain: https://teleionlabs.com/examples/github-org-brain
