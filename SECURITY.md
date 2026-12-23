@@ -5,6 +5,6 @@ network calls, no secrets, and no vendored third-party binaries.
 
 ## Reporting
 
-Email **amarel.taylor.s@gmail.com** for any security concern (for example, a
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/open-source-engineering-programs-directory/security/advisories/new) for any security concern (for example, a
 listed link compromised or redirecting to a malicious site) rather than opening
 a public issue.
